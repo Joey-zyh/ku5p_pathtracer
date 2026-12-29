@@ -166,8 +166,8 @@ module eth_udp_wrapper #(
     udp_complete #(
         .ARP_CACHE_ADDR_WIDTH           (9),
         .ARP_REQUEST_RETRY_COUNT        (4),
-        .ARP_REQUEST_RETRY_INTERVAL     (125000000 * 2),
-        .ARP_REQUEST_TIMEOUT            (125000000 * 30),
+        .ARP_REQUEST_RETRY_INTERVAL     (36'd125000000 * 36'd2),
+        .ARP_REQUEST_TIMEOUT            (36'd125000000 * 36'd3),
         .UDP_CHECKSUM_GEN_ENABLE        (1),
         .UDP_CHECKSUM_PAYLOAD_FIFO_DEPTH(2048),
         .UDP_CHECKSUM_HEADER_FIFO_DEPTH (8)
