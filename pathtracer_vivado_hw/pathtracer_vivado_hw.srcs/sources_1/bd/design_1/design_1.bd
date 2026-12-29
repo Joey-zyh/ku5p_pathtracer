@@ -1,0 +1,923 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0xEB90D2BDBAE4AA92",
+      "device": "xcku5p-ffvb676-2-i",
+      "gen_directory": "../../../../pathtracer_vivado_hw.gen/sources_1/bd/design_1",
+      "name": "design_1",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2025.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "clk_wiz_0": "",
+      "proc_sys_reset_0": "",
+      "udp_echo_core_0": "",
+      "eth_udp_wrapper_0": ""
+    },
+    "ports": {
+      "sys_clk_n": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "design_1_clk_in1_n_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "sys_clk_p": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "design_1_clk_in1_p_0",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "sys_rst_n": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "led": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "eth_txd": {
+        "direction": "O",
+        "left": "3",
+        "right": "0"
+      },
+      "eth_tx_ctl": {
+        "direction": "O"
+      },
+      "eth_txc": {
+        "direction": "O"
+      },
+      "eth_rxc": {
+        "direction": "I"
+      },
+      "eth_rx_ctl": {
+        "direction": "I"
+      },
+      "eth_rxd": {
+        "direction": "I",
+        "left": "3",
+        "right": "0"
+      }
+    },
+    "components": {
+      "clk_wiz_0": {
+        "vlnv": "xilinx.com:ip:clk_wiz:6.0",
+        "ip_revision": "17",
+        "xci_name": "design_1_clk_wiz_0_0",
+        "xci_path": "ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0.xci",
+        "inst_hier_path": "clk_wiz_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "CLKIN1_JITTER_PS": {
+            "value": "50.0"
+          },
+          "CLKIN2_JITTER_PS": {
+            "value": "78.12"
+          },
+          "CLKOUT1_JITTER": {
+            "value": "99.538"
+          },
+          "CLKOUT1_PHASE_ERROR": {
+            "value": "80.662"
+          },
+          "CLKOUT1_REQUESTED_OUT_FREQ": {
+            "value": "125.000"
+          },
+          "CLKOUT2_JITTER": {
+            "value": "87.134"
+          },
+          "CLKOUT2_PHASE_ERROR": {
+            "value": "80.662"
+          },
+          "CLKOUT2_REQUESTED_OUT_FREQ": {
+            "value": "250"
+          },
+          "CLKOUT2_USED": {
+            "value": "true"
+          },
+          "MMCM_CLKFBOUT_MULT_F": {
+            "value": "6.250"
+          },
+          "MMCM_CLKIN1_PERIOD": {
+            "value": "5.000"
+          },
+          "MMCM_CLKIN2_PERIOD": {
+            "value": "10.0"
+          },
+          "MMCM_CLKOUT0_DIVIDE_F": {
+            "value": "10.000"
+          },
+          "MMCM_CLKOUT1_DIVIDE": {
+            "value": "5"
+          },
+          "MMCM_DIVCLK_DIVIDE": {
+            "value": "1"
+          },
+          "NUM_OUT_CLKS": {
+            "value": "2"
+          },
+          "OPTIMIZE_CLOCKING_STRUCTURE_EN": {
+            "value": "true"
+          },
+          "PRIM_IN_FREQ": {
+            "value": "200.000"
+          },
+          "PRIM_SOURCE": {
+            "value": "Differential_clock_capable_pin"
+          },
+          "SECONDARY_SOURCE": {
+            "value": "Single_ended_clock_capable_pin"
+          },
+          "USE_INCLK_SWITCHOVER": {
+            "value": "false"
+          },
+          "USE_RESET": {
+            "value": "false"
+          }
+        }
+      },
+      "proc_sys_reset_0": {
+        "vlnv": "xilinx.com:ip:proc_sys_reset:5.0",
+        "ip_revision": "17",
+        "xci_name": "design_1_proc_sys_reset_0_0",
+        "xci_path": "ip/design_1_proc_sys_reset_0_0/design_1_proc_sys_reset_0_0.xci",
+        "inst_hier_path": "proc_sys_reset_0",
+        "has_run_ip_tcl": "true"
+      },
+      "udp_echo_core_0": {
+        "vlnv": "xilinx.com:module_ref:udp_echo_core:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_1_udp_echo_core_0_0",
+        "xci_path": "ip/design_1_udp_echo_core_0_0/design_1_udp_echo_core_0_0.xci",
+        "inst_hier_path": "udp_echo_core_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "udp_echo_core",
+          "boundary_crc": "0x0"
+        },
+        "interface_ports": {
+          "rx_udp_payload": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk_wiz_0_0_clk_out1",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "rx_udp_payload_tdata",
+                "direction": "I",
+                "left": "7",
+                "right": "0"
+              },
+              "TLAST": {
+                "physical_name": "rx_udp_payload_tlast",
+                "direction": "I"
+              },
+              "TUSER": {
+                "physical_name": "rx_udp_payload_tuser",
+                "direction": "I"
+              },
+              "TVALID": {
+                "physical_name": "rx_udp_payload_tvalid",
+                "direction": "I"
+              },
+              "TREADY": {
+                "physical_name": "rx_udp_payload_tready",
+                "direction": "O"
+              }
+            }
+          },
+          "tx_udp_payload": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk_wiz_0_0_clk_out1",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "tx_udp_payload_tdata",
+                "direction": "O",
+                "left": "7",
+                "right": "0"
+              },
+              "TLAST": {
+                "physical_name": "tx_udp_payload_tlast",
+                "direction": "O"
+              },
+              "TUSER": {
+                "physical_name": "tx_udp_payload_tuser",
+                "direction": "O"
+              },
+              "TVALID": {
+                "physical_name": "tx_udp_payload_tvalid",
+                "direction": "O"
+              },
+              "TREADY": {
+                "physical_name": "tx_udp_payload_tready",
+                "direction": "I"
+              }
+            }
+          }
+        },
+        "ports": {
+          "clk_125m": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "rst_125m",
+                "value_src": "constant"
+              },
+              "ASSOCIATED_BUSIF": {
+                "value": "tx_udp_payload:rx_udp_payload",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk_wiz_0_0_clk_out1",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst_125m": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH",
+                "value_src": "constant"
+              }
+            }
+          },
+          "eth_speed": {
+            "direction": "I",
+            "left": "1",
+            "right": "0"
+          },
+          "tx_udp_hdr_valid": {
+            "direction": "O"
+          },
+          "tx_udp_hdr_ready": {
+            "direction": "I"
+          },
+          "tx_udp_dest_ip": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "tx_udp_src_port": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "tx_udp_dest_port": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "tx_udp_length": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "rx_udp_hdr_valid": {
+            "direction": "I"
+          },
+          "rx_udp_hdr_ready": {
+            "direction": "O"
+          },
+          "rx_udp_src_ip": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "rx_udp_src_port": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "rx_udp_dest_port": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "rx_udp_length": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "led": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          }
+        }
+      },
+      "eth_udp_wrapper_0": {
+        "vlnv": "xilinx.com:module_ref:eth_udp_wrapper:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_1_eth_udp_wrapper_0_0",
+        "xci_path": "ip/design_1_eth_udp_wrapper_0_0/design_1_eth_udp_wrapper_0_0.xci",
+        "inst_hier_path": "eth_udp_wrapper_0",
+        "has_run_ip_tcl": "true",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "eth_udp_wrapper",
+          "boundary_crc": "0x0"
+        },
+        "interface_ports": {
+          "rx_udp_payload": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk_wiz_0_0_clk_out1",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "rx_udp_payload_tdata",
+                "direction": "O",
+                "left": "7",
+                "right": "0"
+              },
+              "TLAST": {
+                "physical_name": "rx_udp_payload_tlast",
+                "direction": "O"
+              },
+              "TUSER": {
+                "physical_name": "rx_udp_payload_tuser",
+                "direction": "O"
+              },
+              "TVALID": {
+                "physical_name": "rx_udp_payload_tvalid",
+                "direction": "O"
+              },
+              "TREADY": {
+                "physical_name": "rx_udp_payload_tready",
+                "direction": "I"
+              }
+            }
+          },
+          "tx_udp_payload": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk_wiz_0_0_clk_out1",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "tx_udp_payload_tdata",
+                "direction": "I",
+                "left": "7",
+                "right": "0"
+              },
+              "TLAST": {
+                "physical_name": "tx_udp_payload_tlast",
+                "direction": "I"
+              },
+              "TUSER": {
+                "physical_name": "tx_udp_payload_tuser",
+                "direction": "I"
+              },
+              "TVALID": {
+                "physical_name": "tx_udp_payload_tvalid",
+                "direction": "I"
+              },
+              "TREADY": {
+                "physical_name": "tx_udp_payload_tready",
+                "direction": "O"
+              }
+            }
+          }
+        },
+        "ports": {
+          "clk_125m": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "rst_125m",
+                "value_src": "constant"
+              },
+              "ASSOCIATED_BUSIF": {
+                "value": "tx_udp_payload:rx_udp_payload",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "125000000",
+                "value_src": "ip_prop"
+              },
+              "PHASE": {
+                "value": "0.0",
+                "value_src": "ip_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_clk_wiz_0_0_clk_out1",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst_125m": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_HIGH",
+                "value_src": "constant"
+              }
+            }
+          },
+          "eth_rxc": {
+            "direction": "I"
+          },
+          "eth_rx_ctl": {
+            "direction": "I"
+          },
+          "eth_rxd": {
+            "direction": "I",
+            "left": "3",
+            "right": "0"
+          },
+          "eth_txc": {
+            "direction": "O"
+          },
+          "eth_tx_ctl": {
+            "direction": "O"
+          },
+          "eth_txd": {
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "eth_speed": {
+            "direction": "O",
+            "left": "1",
+            "right": "0"
+          },
+          "tx_udp_hdr_valid": {
+            "direction": "I"
+          },
+          "tx_udp_hdr_ready": {
+            "direction": "O"
+          },
+          "tx_udp_dest_ip": {
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "tx_udp_src_port": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "tx_udp_dest_port": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "tx_udp_length": {
+            "direction": "I",
+            "left": "15",
+            "right": "0"
+          },
+          "rx_udp_hdr_valid": {
+            "direction": "O"
+          },
+          "rx_udp_hdr_ready": {
+            "direction": "I"
+          },
+          "rx_udp_src_ip": {
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "rx_udp_src_port": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "rx_udp_dest_port": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          },
+          "rx_udp_length": {
+            "direction": "O",
+            "left": "15",
+            "right": "0"
+          }
+        }
+      }
+    },
+    "interface_nets": {
+      "eth_udp_wrapper_0_rx_udp_payload": {
+        "interface_ports": [
+          "udp_echo_core_0/rx_udp_payload",
+          "eth_udp_wrapper_0/rx_udp_payload"
+        ]
+      },
+      "udp_echo_core_0_tx_udp_payload": {
+        "interface_ports": [
+          "udp_echo_core_0/tx_udp_payload",
+          "eth_udp_wrapper_0/tx_udp_payload"
+        ]
+      }
+    },
+    "nets": {
+      "clk_in1_n_0_1": {
+        "ports": [
+          "sys_clk_n",
+          "clk_wiz_0/clk_in1_n"
+        ]
+      },
+      "clk_in1_p_0_1": {
+        "ports": [
+          "sys_clk_p",
+          "clk_wiz_0/clk_in1_p"
+        ]
+      },
+      "clk_wiz_0_clk_out1": {
+        "ports": [
+          "clk_wiz_0/clk_out1",
+          "proc_sys_reset_0/slowest_sync_clk",
+          "eth_udp_wrapper_0/clk_125m",
+          "udp_echo_core_0/clk_125m"
+        ]
+      },
+      "clk_wiz_0_locked": {
+        "ports": [
+          "clk_wiz_0/locked",
+          "proc_sys_reset_0/dcm_locked"
+        ]
+      },
+      "eth_rx_ctl_0_1": {
+        "ports": [
+          "eth_rx_ctl",
+          "eth_udp_wrapper_0/eth_rx_ctl"
+        ]
+      },
+      "eth_rxc_0_1": {
+        "ports": [
+          "eth_rxc",
+          "eth_udp_wrapper_0/eth_rxc"
+        ]
+      },
+      "eth_rxd_0_1": {
+        "ports": [
+          "eth_rxd",
+          "eth_udp_wrapper_0/eth_rxd"
+        ]
+      },
+      "eth_udp_wrapper_0_eth_speed": {
+        "ports": [
+          "eth_udp_wrapper_0/eth_speed",
+          "udp_echo_core_0/eth_speed"
+        ]
+      },
+      "eth_udp_wrapper_0_eth_tx_ctl": {
+        "ports": [
+          "eth_udp_wrapper_0/eth_tx_ctl",
+          "eth_tx_ctl"
+        ]
+      },
+      "eth_udp_wrapper_0_eth_txc": {
+        "ports": [
+          "eth_udp_wrapper_0/eth_txc",
+          "eth_txc"
+        ]
+      },
+      "eth_udp_wrapper_0_eth_txd": {
+        "ports": [
+          "eth_udp_wrapper_0/eth_txd",
+          "eth_txd"
+        ]
+      },
+      "eth_udp_wrapper_0_rx_udp_dest_port": {
+        "ports": [
+          "eth_udp_wrapper_0/rx_udp_dest_port",
+          "udp_echo_core_0/rx_udp_dest_port"
+        ]
+      },
+      "eth_udp_wrapper_0_rx_udp_hdr_valid": {
+        "ports": [
+          "eth_udp_wrapper_0/rx_udp_hdr_valid",
+          "udp_echo_core_0/rx_udp_hdr_valid"
+        ]
+      },
+      "eth_udp_wrapper_0_rx_udp_length": {
+        "ports": [
+          "eth_udp_wrapper_0/rx_udp_length",
+          "udp_echo_core_0/rx_udp_length"
+        ]
+      },
+      "eth_udp_wrapper_0_rx_udp_src_ip": {
+        "ports": [
+          "eth_udp_wrapper_0/rx_udp_src_ip",
+          "udp_echo_core_0/rx_udp_src_ip"
+        ]
+      },
+      "eth_udp_wrapper_0_rx_udp_src_port": {
+        "ports": [
+          "eth_udp_wrapper_0/rx_udp_src_port",
+          "udp_echo_core_0/rx_udp_src_port"
+        ]
+      },
+      "eth_udp_wrapper_0_tx_udp_hdr_ready": {
+        "ports": [
+          "eth_udp_wrapper_0/tx_udp_hdr_ready",
+          "udp_echo_core_0/tx_udp_hdr_ready"
+        ]
+      },
+      "ext_reset_in_0_1": {
+        "ports": [
+          "sys_rst_n",
+          "proc_sys_reset_0/ext_reset_in"
+        ]
+      },
+      "proc_sys_reset_0_peripheral_reset": {
+        "ports": [
+          "proc_sys_reset_0/peripheral_reset",
+          "eth_udp_wrapper_0/rst_125m",
+          "udp_echo_core_0/rst_125m"
+        ]
+      },
+      "udp_echo_core_0_led": {
+        "ports": [
+          "udp_echo_core_0/led",
+          "led"
+        ]
+      },
+      "udp_echo_core_0_rx_udp_hdr_ready": {
+        "ports": [
+          "udp_echo_core_0/rx_udp_hdr_ready",
+          "eth_udp_wrapper_0/rx_udp_hdr_ready"
+        ]
+      },
+      "udp_echo_core_0_tx_udp_dest_ip": {
+        "ports": [
+          "udp_echo_core_0/tx_udp_dest_ip",
+          "eth_udp_wrapper_0/tx_udp_dest_ip"
+        ]
+      },
+      "udp_echo_core_0_tx_udp_dest_port": {
+        "ports": [
+          "udp_echo_core_0/tx_udp_dest_port",
+          "eth_udp_wrapper_0/tx_udp_dest_port"
+        ]
+      },
+      "udp_echo_core_0_tx_udp_hdr_valid": {
+        "ports": [
+          "udp_echo_core_0/tx_udp_hdr_valid",
+          "eth_udp_wrapper_0/tx_udp_hdr_valid"
+        ]
+      },
+      "udp_echo_core_0_tx_udp_length": {
+        "ports": [
+          "udp_echo_core_0/tx_udp_length",
+          "eth_udp_wrapper_0/tx_udp_length"
+        ]
+      },
+      "udp_echo_core_0_tx_udp_src_port": {
+        "ports": [
+          "udp_echo_core_0/tx_udp_src_port",
+          "eth_udp_wrapper_0/tx_udp_src_port"
+        ]
+      }
+    }
+  }
+}
