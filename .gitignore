@@ -1,0 +1,42 @@
+# Python 虚拟环境与缓存（Ubuntu 上位机）
+.venv/
+__pycache__/
+*.pyc
+
+# C++ 上位机编译产物与 IDE 本机索引
+build/
+CMakeFiles/
+CMakeCache.txt
+_ide/
+compile_commands.json
+.clangd
+
+# 仿真生成的波形、二进制与中间产物
+obj_dir/
+*.vcd
+*.fst
+*.bin
+*.raw
+
+# Vivado 日志、临时文件与调试探针
+.Xil/
+*.log
+*.jou
+*.str
+*.zip
+
+# Vivado 自动生成的重型构建目录（保留 .xpr 和 *.srcs/）
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+*.bit
+*.ltx
+*.dcp
+*.xsa
+
+# 编辑器临时交换文件（比如 Vim 的 .swp）
+*.swp
+*~
